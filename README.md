@@ -1,7 +1,7 @@
 <h1 align="center">Matheus Coelho</h1>
 
 <p align="center">
-  Desenvolvedor Full Stack em formação · Go · Maceió, AL
+  Desenvolvedor Full Stack em formação
 </p>
 
 Estudante de Desenvolvimento de Software. Construo aplicações web completas, com backend em Go e SQLite e frontend em HTML, CSS e JavaScript.
